@@ -1,2 +1,3 @@
-# pranahitha
-This project contains all files regarding pranahitha  a geo intelligence platform
+# DES_OI_Pranahitha
+
+Open Innovation - Pranahitha
